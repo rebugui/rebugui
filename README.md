@@ -1,4 +1,4 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=timeAuto&height=250&section=header&text=Welcome%20to%20Rebugui%20Space&fontSize=50&fontColor=ffffff&animation=twinkling)
+<img src="assets/rebugui.gif" width="100%" alt="Pixel art of a small turtle in a black hoodie and cap spinning and sliding across a dark security operations center on an office chair, crashing off screen, and rolling back with a sheet of paper stuck to its face.">
 
 
 <div align="center">
