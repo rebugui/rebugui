@@ -1,4 +1,4 @@
-<img src="assets/rebugui.gif" width="100%" alt="Pixel art of a small turtle in a black hoodie and cap spinning on an office chair in a dark security operations center, in front of a wall-sized world map.">
+<img src="assets/rebugui.gif" width="100%" alt="Pixel art of a small turtle in a black hoodie and cap spinning and sliding across a dark security operations center on an office chair, crashing off screen, and rolling back with a sheet of paper stuck to its face.">
 
 
 <div align="center">
