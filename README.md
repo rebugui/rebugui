@@ -1,4 +1,7 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=timeAuto&height=250&section=header&text=Welcome%20to%20Rebugui%20Space&fontSize=50&fontColor=ffffff&animation=twinkling)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-night.svg">
+  <img src="assets/banner-day.svg" width="100%" alt="Pixel art of a desk by the sea. A turtle in a black hoodie and cap sits beside a monitor with a bug on it.">
+</picture>
 
 
 <div align="center">
