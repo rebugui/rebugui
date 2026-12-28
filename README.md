@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-night.svg">
-  <img src="assets/banner-day.svg" width="100%" alt="Pixel art of a desk by the sea. A turtle in a black hoodie and cap sits beside a monitor with a bug on it.">
-</picture>
+<img src="assets/rebugui.gif" width="100%" alt="A turtle in a black hoodie and cap stands under a big moon patterned like a turtle shell, tucks into its shell, then hops back out among fireflies.">
 
 
 <div align="center">
