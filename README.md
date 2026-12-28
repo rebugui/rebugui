@@ -1,4 +1,4 @@
-<img src="assets/rebugui.gif" width="100%" alt="A turtle in a black hoodie and cap stands under a big moon patterned like a turtle shell, tucks into its shell, then hops back out among fireflies.">
+<img src="assets/rebugui.gif" width="100%" alt="Pixel art of a small turtle in a black hoodie and cap spinning on an office chair in a dark security operations center, in front of a wall-sized world map.">
 
 
 <div align="center">
